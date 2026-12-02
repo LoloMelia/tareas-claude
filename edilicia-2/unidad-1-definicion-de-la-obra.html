@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Unidad 1 — Definición de la Obra</title>
+<style>
+  :root{
+    --bg:#ffffff; --fg:#1a1a1a; --muted:#5a5a5a;
+    --red:#c0001a; --rule:#d8d8d8; --box:#f6f6f4; --accent:#1a3f6b;
+  }
+  @media (prefers-color-scheme: dark){
+    :root:not([data-theme="light"]){
+      --bg:#17181a; --fg:#ececec; --muted:#a8a8a8;
+      --red:#ff6b6b; --rule:#33353a; --box:#202226; --accent:#8fb8e8;
+    }
+  }
+  :root[data-theme="dark"]{
+    --bg:#17181a; --fg:#ececec; --muted:#a8a8a8;
+    --red:#ff6b6b; --rule:#33353a; --box:#202226; --accent:#8fb8e8;
+  }
+  *{box-sizing:border-box}
+  body{
+    background:var(--bg); color:var(--fg); margin:0;
+    font-family:Georgia,"Times New Roman",serif; font-size:17px; line-height:1.65;
+  }
+  .wrap{max-width:820px; margin:0 auto; padding:48px 16px 96px}
+  h1{font-size:1.9rem; line-height:1.2; margin:0 0 .2em}
+  h2{font-size:1.35rem; margin:2.4em 0 .5em; padding-bottom:.25em; border-bottom:2px solid var(--rule)}
+  h3{font-size:1.08rem; margin:1.7em 0 .4em; color:var(--accent)}
+  .sub{color:var(--muted); font-size:.92rem; margin:0 0 2.5em; font-style:italic}
+  r{color:var(--red); font-weight:700}
+  p,li{margin:.5em 0}
+  ul,ol{padding-left:1.4em}
+  table{width:100%; border-collapse:collapse; margin:1em 0; font-size:.93rem}
+  th,td{border:1px solid var(--rule); padding:.5em .7em; text-align:left; vertical-align:top}
+  th{background:var(--box); font-weight:700}
+  .box{background:var(--box); border-left:4px solid var(--red); padding:.9em 1.1em; margin:1.2em 0; border-radius:0 6px 6px 0}
+  .cols{display:grid; grid-template-columns:1fr 1fr; gap:1rem}
+  @media (max-width:640px){ .cols{grid-template-columns:1fr} .wrap{padding:28px 16px 64px} }
+  code{font-family:ui-monospace,Menlo,Consolas,monospace; font-size:.88em; background:var(--box); padding:.1em .35em; border-radius:4px}
+  .paq{font-size:.95rem}
+  @media print{ body{background:#fff;color:#000} r{color:#c0001a} .box{background:#f3f3f3} }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<h1>Producción Edilicia II — Unidad 1</h1>
+<p class="sub">Definición de la Obra + Detalles Constructivos · UNR – FAPyD · Cátedra Arq. Panvini — Arq. Mgs. Nancy Murialdo / Arq. Mgs. Ana Espinosa</p>
+
+<h2>1. Metodología de trabajo</h2>
+<p>La materia se recorre en 6 etapas. La Unidad 1 es la primera: <r>DEFINIR LA OBRA</r>.</p>
+<table>
+<tr><th>Etapa</th><th>Qué produce</th></tr>
+<tr><td><r>1. Definir la obra</r></td><td><r>Lista de Rubros</r> + <r>Pliego de Especificaciones Técnicas</r></td></tr>
+<tr><td>2. Computar la obra</td><td>10 planillas de cómputo</td></tr>
+<tr><td>3. Presupuestar</td><td>Costos unitarios (morteros / hormigones / rubros), subcontratos, gastos generales, planilla de presupuesto</td></tr>
+<tr><td>4. Planificar</td><td>Diagramación, matriz de precedencia, plan de trabajo / Gantt</td></tr>
+<tr><td>5. Construir</td><td>Pliego de condiciones generales y particulares, certificados de obra y de variación de costos</td></tr>
+<tr><td>6. Encuadre legal</td><td>Aspectos legales, licitaciones, sistemas de contratación, contratos</td></tr>
+</table>
+
+<p><strong>Objetivo:</strong> brindar conceptos básicos y el procedimiento de trabajo para la <r>definición de la obra</r>.</p>
+<ol>
+<li>Se parte de un <r>Legajo de obra</r> completo y detallado.</li>
+<li>Se define qué <r>rubros</r> componen la obra.</li>
+<li>Se redactan las <r>especificaciones técnicas</r>: cómo se realizan los rubros, materiales, espesores y ejecución.</li>
+</ol>
+<div class="box">Finalidad: <r>ORGANIZAR Y GESTIONAR EL PROCESO DE OBRA</r>.</div>
+
+<h2>2. Los tres documentos</h2>
+
+<h3>2.1 Legajo de obra — documentación <r>GRÁFICA</r></h3>
+<p>Completa la definición de la obra. Debe ser <r>detallado y completo</r>: planos, planillas de terminaciones y <r>detalles constructivos</r>.</p>
+
+<h3>2.2 Lista de Rubros — documentación <r>ESCRITA</r></h3>
+<p>Detalla y <r>ordena todos los rubros</r> que participan en la obra y define la <r>unidad de cómputo</r>.</p>
+<p><strong>Permite:</strong> <r>organizar</r> · <r>ordenar los rubros</r> · <r>definir unidades de cómputo</r> de los trabajos.</p>
+
+<h3>2.3 Pliego de Especificaciones Técnicas — documentación <r>ESCRITA</r></h3>
+<p>Define <r>cómo se ejecutan los trabajos</r>; especifica y determina <r>espesores</r>, <r>dosajes</r>, <r>calidad de materiales</r> y <r>modo de colocación</r>.</p>
+
+<h2>3. Lista de Rubros</h2>
+<p><strong>Estructura fija:</strong> <code><r>RUBRO / ÍTEM / SUBÍTEM / DESIGNACIÓN / UNIDAD DE CÓMPUTO</r></code></p>
+<ul>
+<li><r>RUBRO</r>: los rubros pertenecientes a la obra en estudio.</li>
+<li><r>ÍTEM</r>: ítems que pertenecen al rubro anteriormente especificado.</li>
+<li><r>SUBÍTEM</r>: subítem del ítem anteriormente especificado.</li>
+<li><r>DESIGNACIÓN</r>: descripción del trabajo de cada rubro / ítem / subítem.</li>
+<li><r>UNIDAD DE CÓMPUTO</r>: unidad en que se computará (<r>Gl</r>, <r>m</r>, <r>m²</r>, <r>m³</r>).</li>
+</ul>
+
+<h3>Consideraciones</h3>
+<ul>
+<li>Consultar la <r>Lista Patrón</r> de la cátedra (trae la mayoría de los rubros).</li>
+<li>Si no figura un rubro específico, se <r>agrega con la misma metodología y el mismo orden</r>.</li>
+</ul>
+
+<h3>Procedimiento (5 pasos)</h3>
+<ol>
+<li>Consultar el <r>legajo de obra</r>.</li>
+<li>Utilizar la <r>planilla de terminaciones</r>.</li>
+<li>Consultar apuntes de cátedra y clases teóricas.</li>
+<li>Utilizar la <r>Lista Patrón</r> de la cátedra.</li>
+<li><r>Controlar y corregir la numeración</r> de rubros, ítems y subítems.</li>
+</ol>
+
+<h3>Rubros típicos</h3>
+<p>1. Preparación del terreno y replanteo · 2. Demoliciones · 3. Movimiento de tierra · 4. Banquina de cimientos · 5. Capas aisladoras · 6. Estructura resistente · 7. Cubierta de techo · 8. Mamposterías…</p>
+
+<h3>Ejemplos de carga</h3>
+<table>
+<tr><th>Rubro</th><th>Ítem</th><th>Subítem</th><th>Unidad</th></tr>
+<tr><td>Movimiento de tierra</td><td>Relleno y compactación</td><td>—</td><td><r>m³</r></td></tr>
+<tr><td>Estructura resistente</td><td>Hormigón armado</td><td>Base de hormigón armado</td><td><r>m³</r></td></tr>
+<tr><td>Estructura resistente</td><td>Losa de viguetas prefabricadas</td><td>Viguetas pretensadas + ladrillo de poliestireno</td><td><r>m²</r></td></tr>
+</table>
+
+<h2>4. Pliego de Especificaciones Técnicas</h2>
+<p>Es un <r>documento contractual</r> que define los aspectos técnicos, el <r>modo de ejecución</r>, la <r>calidad</r>, los <r>materiales</r>, la <r>colocación</r> y los requerimientos para la correcta ejecución. Forma parte de la <r>documentación escrita de obra</r>.</p>
+
+<h3>Documentación de una obra de arquitectura</h3>
+<div class="cols">
+<div>
+<p><strong><r>DOCUMENTACIÓN BÁSICA</r></strong><br><em>(necesaria para firmar el Contrato de Construcción)</em></p>
+<p><u>Gráfica</u>: Legajo de obra.<br>
+<u>Escrita</u>: <r>Lista de Rubros</r>, <r>Pliego de Especificaciones Técnicas</r>, Pliego de Condiciones Generales y Particulares, Contrata / Planilla de Valores de obra.</p>
+</div>
+<div>
+<p><strong><r>DOCUMENTACIÓN ACCESORIA</r></strong><br><em>(posterior a la firma del Contrato)</em></p>
+<p>Actas de obra · Planes de trabajo · Planificación y diagramación · Detalles varios · Notificaciones · Certificados de avance de obra · Certificados de variación de costo · Otros.</p>
+</div>
+</div>
+
+<h3>Para qué sirve al profesional</h3>
+<ul>
+<li><r>Controlar la calidad</r> de ejecución de los trabajos y sus materiales.</li>
+<li><r>Inspeccionar, aprobar y/o rechazar</r> los trabajos realizados.</li>
+<li><r>Resguardar los riesgos</r> de la mala ejecución.</li>
+</ul>
+
+<h3>Preguntas que debe responder</h3>
+<ul>
+<li>¿Qué <r>material</r> se utiliza?</li>
+<li>¿Qué <r>dosaje</r> tiene el material?</li>
+<li>¿Qué <r>calidad</r> debe tener el material adoptado?</li>
+<li>¿Qué <r>espesores y medidas</r> tiene el rubro a realizar?</li>
+<li>¿Cómo será su <r>modo de ejecución</r>? (formas de colocación y tecnologías recomendadas)</li>
+<li>¿Qué <r>cuidados</r> se deben tener durante la ejecución? (niveles, terminaciones, acabados, juntas…)</li>
+<li>¿Qué <r>ensayos y verificaciones</r> se deben realizar?</li>
+</ul>
+
+<h3>Redacción</h3>
+<p>Se redacta <r>respetando el orden de la Lista de Rubros</r>, que organiza, ordena y define las unidades de cómputo.</p>
+<div class="box paq">
+<strong>Ejemplo — Rubro 4: Capas aisladoras.</strong> Espesor <r>2 cm</r> las horizontales y <r>1,5 cm</r> las verticales; mortero tipo <r>"E1"</r> dosaje <r>1:3+H</r> con hidrófugo químico inorgánico; aisladas <r>a cuchara</r>; la horizontal superior <r>una hilada sobre el nivel de piso terminado</r> interior; en los vanos <r>no se interrumpen</r>, bajan y corren debajo de los marcos; bajo contrapiso en contacto con tierra, <r>film de polietileno 200 micrones</r> (50 gr/m²) en fajas de 6 m <r>solapadas 20 cm</r>.
+</div>
+
+<h2>5. Detalles Constructivos</h2>
+
+<h3>Concepto</h3>
+<ul>
+<li>Cada proyecto presenta detalles específicos que dependen de las <r>tipologías constructivas seleccionadas</r>.</li>
+<li>Deben ser <r>cuidadosamente diseñados y ejecutados en todas las etapas</r> para evitar <r>daños y/o patologías constructivas</r>.</li>
+</ul>
+
+<h3>Objetivos</h3>
+<ul>
+<li>Proporcionar conocimientos aplicables al proyecto que permitan una <r>buena construcción</r>.</li>
+<li>Identificar y resolver los posibles <r>daños y/o patologías</r> provenientes de la falta de resolución en el <r>proyecto ejecutivo</r>.</li>
+</ul>
+
+<h3>Desarrollo</h3>
+<ul>
+<li>El estudio de los detalles permite resolver las <r>uniones</r> y la resolución de los <r>componentes</r>.</li>
+<li>Abarca <r>desde la cimentación hasta las terminaciones finales</r>.</li>
+<li>Resolución integral del sistema constructivo: <r>cimentaciones – estructuras – terminaciones</r>.</li>
+</ul>
+<div class="box">Los <r>ENCUENTROS</r> entre esas tres son <r>los puntos más críticos</r>: ahí se dan las <r>patologías</r> por las malas resoluciones.</div>
+
+<h3>5.1 Cimentaciones</h3>
+<p>Es fundamental resolverlas correctamente ya que sobre ellas <r>se apoya toda la estructura</r>. Las más comunes:</p>
+<ol>
+<li><r>Cimentaciones corridas</r></li>
+<li><r>Zapatas</r> aisladas o corridas</li>
+<li><r>Pilotes / pilotines</r></li>
+<li><r>Bases de hormigón</r></li>
+</ol>
+<p>Siempre se parte de un <r>estudio de suelo</r>.</p>
+
+<h3>5.2 Estructuras de soporte</h3>
+<p><r>Mamposterías portantes</r> / estructuras de <r>hormigón armado</r>, <r>metálicas</r>… Soportan las <r>cargas horizontales y verticales</r> que permiten la <r>estabilidad y seguridad</r> del edificio.</p>
+
+<h3>5.3 Terminaciones y acabados</h3>
+<p>Revoques, revestimientos, pisos, techos, pinturas, elementos decorativos. La elección de materiales y modos de ejecución debe asegurar <r>durabilidad y mantenimiento</r>.</p>
+
+<h2>6. Aspectos a tener en cuenta en el desarrollo</h2>
+<ul>
+<li>Definir <r>NIVEL DE TERRENO NATURAL (0.00)</r> y <r>acotar las profundidades</r>.</li>
+<li>Identificar el <r>CAJÓN HIDRÁULICO</r>: refuerzos <r>horizontales y verticales</r>.</li>
+<li><r>CONTRAPISOS</r>: espesores y dosajes.</li>
+<li><r>MUROS DOBLES</r>: azotado impermeable – pintura asfáltica – aislaciones.</li>
+<li><r>JUNTAS DE DILATACIÓN</r>: encuentros con losas de H°A° y mojinetes.</li>
+<li><r>AISLACIÓN HIDRÁULICA</r>: en cubiertas, <r>membrana asfáltica</r>, encuentro con mojinetes, salientes y embudos.</li>
+<li><r>TERMINACIONES</r>: encuentros de diferentes materiales y elementos constructivos; colocación de aislantes y acabados.</li>
+<li><r>MOJINETES</r>: <r>1/3 a 1/4 de ladrillo en voladizo</r>.</li>
+<li>Definir <r>niveles de pisos</r> y <r>cotas</r>.</li>
+<li><r>Pendiente de escurrimiento</r> en cubiertas · <r>umbral</r> y material (con pendiente).</li>
+</ul>
+
+<h2>7. Paquetes constructivos de los cortes</h2>
+
+<h3>Piso en contacto con el terreno <span style="font-weight:400;color:var(--muted)">(de abajo hacia arriba)</span></h3>
+<p class="paq">Relleno de <r>tierra apisonada</r> → <r>film de polietileno 200 micrones</r> → <r>contrapiso de H° pobre e=12/15 cm</r> → <r>carpeta de cemento y arena e=2,5 cm</r> → <r>piso porcelanato s/Klaucol e=2,5 cm</r>.</p>
+
+<h3>Cimentación <span style="font-weight:400;color:var(--muted)">(cotas del ejemplo)</span></h3>
+<p class="paq"><r>Cimiento de hormigón pobre "H2"</r> a <r>−1.00</r> → <r>banquina de mampostería de cimientos</r> (mortero "A1") hasta ≈ <r>−0.60 / −0.30</r> → <r>viga de encadenado H°A° "HE1"</r> → <r>CAJÓN HIDRÁULICO</r> (revoque impermeable "E1": 1 cemento : 3 arena mediana + hidrófugo) en el arranque del muro, en torno al <r>±0.00</r> → <r>mampostería de elevación</r> → <r>revoque exterior (J+E)</r> → <r>alféizar de granito</r>.</p>
+
+<h3>Cubierta <span style="font-weight:400;color:var(--muted)">(de abajo hacia arriba)</span></h3>
+<p class="paq"><r>Losa H°A° e=0,12 m</r> (o losa de viguetas con ladrillo de telgopor) → <r>barrera de vapor</r>: film polietileno 200 u o pintura asfáltica → <r>aislación térmica</r>: poliestireno expandido → <r>hormigón de pendiente</r> → <r>carpeta de cemento y arena e=0,02 m</r> → <r>aislación hidráulica</r>: <r>membrana asfáltica</r>, que <r>sube y se amura en el mojinete</r>.</p>
+
+<h3>Encuentro con el mojinete</h3>
+<p class="paq"><r>Ladrillos 1/3 en voladizo</r> · <r>juntas de dilatación</r> con poliestireno expandido · <r>metal desplegado</r> para absorción de dilatación.</p>
+
+<h2>8. Trabajo práctico de la unidad</h2>
+<ol>
+<li><r>Legajo de obra</r>: completar planos, planillas de terminaciones y realizar los <r>detalles constructivos</r>.</li>
+<li><r>Lista de Rubros</r> y <r>Pliego de Especificaciones Técnicas</r>: realizar ambos documentos con la documentación de la cátedra.</li>
+</ol>
+
+</div>
+</body>
+</html>
