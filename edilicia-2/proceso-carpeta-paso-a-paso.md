@@ -52,8 +52,11 @@ Planos de construcción, cortes, fachadas, estructuras, replanteo, instalaciones
 
 **Paso 2 — Planilla de terminaciones.**
 Se numeran todos los locales y se define, local por local: contrapisos, carpetas, pisos, zócalos, revoques, cielorrasos, revestimientos, umbrales y pinturas, **con material, marca, dosaje y espesor**.
-*[a calcular]* Listado de locales de la Casa I+B — en planta baja: garage doble, lavadero, depósito, cocina-comedor, sala de estar, comedor, baño de visitas, suite principal, galería, patio, toilet externo, solarium; en planta alta: playroom, habitación 1, habitación 2, baño; más fachadas y azoteas.
-Ojo: buena parte de los paramentos son **hormigón visto**, o sea que el rubro es terminación de encofrado, no revoque.
+**Esto ya está hecho** en la Casa I+B: la planilla de locales del proyecto está transcripta completa en [`planilla-de-terminaciones-casa-IB.md`](planilla-de-terminaciones-casa-IB.md).
+
+Son **22 renglones**: 12 locales en planta baja (cocina/comedor, depósito y despensa, lavadero, garage, galería/parrillero, living/comedor, hall, vestidor, dormitorio en suite, baño suite, baño visitas, baño exterior), 5 en planta alta (dormitorio, play room, dormitorio, antebaño, baño), la azotea y las 4 fachadas.
+
+Los rubros que cruza son: mampostería, contrapisos, pisos, zócalos, revoques, revestimiento, yesería, pintura, umbrales/solias/alféizar, mármoles y aberturas. Para el cómputo conviene leerla al revés —por material y no por local—, porque así sale directo la superficie total de cada ítem: cuántos m² de piso flotante SPC, cuántos de porcelanato Batilo, cuántos ml de zócalo de MDF.
 
 ---
 
