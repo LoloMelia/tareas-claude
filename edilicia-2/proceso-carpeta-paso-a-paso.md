@@ -173,6 +173,29 @@ En la Casa I+B es esperable que **estructura y hormigón visto** pesen bastante 
 **Paso 27 — Cronograma general.**
 Llamado a licitación → consultas → apertura de sobres → estudio de propuestas → adjudicación → firma del contrato → acta de entrega del terreno e inicio → recepción provisoria → plazo de garantía (60 días) → recepción definitiva.
 
+**Datos de obra:** vivienda unifamiliar · **12 meses · 53 semanas · 260 días hábiles**.
+
+Cronograma con llamado a licitación el **14 de diciembre de 2026**:
+
+| Hito | Fecha |
+|---|---|
+| Llamado a licitación | lunes 14 de diciembre de 2026 |
+| Consultas | del lunes 11 al lunes 18 de enero de 2027 |
+| Entrega de propuestas — apertura de sobres | lunes 8 de febrero de 2027 — **precio base: FEBRERO 2027** |
+| Estudio de propuestas (10 días) | miércoles 17 de febrero de 2027 |
+| Adjudicación de la obra | lunes 22 de febrero de 2027 |
+| Firma del contrato | lunes 22 de marzo de 2027 |
+| Entrega del terreno — acta de iniciación de los trabajos | jueves 1 de abril de 2027 |
+| Acta de recepción provisoria (12 meses de obra) | viernes 31 de marzo de 2028 |
+| Plazo de garantía | 60 días corridos |
+| Acta de recepción definitiva | martes 30 de mayo de 2028 |
+
+Tres cosas a tener en cuenta:
+
+- El **mes base del presupuesto pasa a ser febrero de 2027**: es la fecha de apertura de sobres. Toda la lista de precios, los costes unitarios y el índice base de la fórmula de variación de costo se atan a ese mes.
+- El plazo de obra de esta casa es de **12 meses**, no de 7. Los 7 meses / 154 días hábiles son de la carpeta modelo (Rueda 9, 131 m²); acá la superficie a computar es más del doble.
+- Las consultas se corrieron a enero. Calcadas del modelo caían entre el 29 de diciembre y el 5 de enero, en plena feria: nadie contesta una consulta técnica esa semana.
+
 **Paso 28 — Llamado a licitación.**
 Objeto, sistema de contratación (**ajuste alzado relativo**), consultas, lugar y fecha de apertura, plazo de ejecución, forma de certificación y fórmula de variación de costo.
 
