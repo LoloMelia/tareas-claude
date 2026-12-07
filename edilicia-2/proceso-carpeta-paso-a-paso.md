@@ -225,6 +225,68 @@ Diseño reglamentario. Atención: además del reglamento municipal de Funes, rig
 
 ---
 
+## Los actores: quién es quién
+
+El pliego define las partes antes de darles obligaciones. Estas son las denominaciones, tal como las fija el Pliego de Especificaciones Generales Particulares (1.2), y quién ocupa cada rol en esta obra:
+
+| Rol | Qué es | En la Casa I+B |
+|---|---|---|
+| **Comitente** | Propietario o locatario que encomienda la ejecución de los trabajos | Hernán Ivarz / Maricel Bertani — Mendoza 6255, Rosario |
+| **Proyectista** | Prepara la documentación que define el carácter y la finalidad de la obra | Arq. Juan Manuel Lamas |
+| **Director de Obra** | Designado por el Comitente para controlar la correcta ejecución | Arq. Juan Manuel Lamas — Tucumán 3820 piso 1, Rosario |
+| **Contratista** | Adjudicatario, responsable de la ejecución material | Tandem Arquitectura — rep. técnico Arq. Adrián García |
+| **Subcontratista** | Ejecuta trabajos específicos, con o sin provisión de materiales | Meko S.R.L. y los gremios (yesería, marmolería, carpinterías, herrería, zinguería) |
+| **Oferente** | Empresa que presenta propuesta; pasa a ser Contratista si se le adjudica | las empresas invitadas |
+
+Tres términos que se confunden y conviene tener separados: el **Contrato** es el conjunto que regula la relación, documentos técnicos incluidos; la **Contrata** es la pieza escrita que fija partes, objeto, sistema de contratación, precio, forma de pago y plazo; la **Oferta** es la propuesta del empresario, que antes de la adjudicación no obliga a nadie más que a él.
+
+---
+
+## Derechos y obligaciones de cada parte
+
+### El Comitente
+
+**Obligaciones.** Entregar el terreno libre de ocupantes en la fecha del acta. Pagar los certificados dentro de los **5 días** de presentados; si observa uno, igual debe pagar la parte no observada. Devolver el fondo de reparos al hacer la recepción definitiva. Pagar el **50 % del sellado** del contrato (1,2 % provincial).
+
+**Derechos.** Retener el **5 % de cada certificado** como fondo de reparos. Aplicar multas del **1 % del monto del contrato por día** de demora, en la iniciación o en la terminación. Rescindir el contrato si el Contratista no inicia, paraliza 30 días corridos, acumula multas por el **15 %** del monto, o transfiere o subcontrata sin autorización. Contratar trabajos por fuera del contrato, coordinándolos con el plan de trabajo.
+
+### El Director de Obra
+
+No es parte del contrato: es el representante técnico del Comitente, y su firma es la que habilita los pagos.
+
+**Obligaciones.** Conformar u observar los certificados dentro de los **5 días hábiles** de recibidos, por escrito. Llevar el Libro de Órdenes de Servicio. Concurrir a la recepción provisional cuando se lo cite —si no va, avisado con 10 días de anticipación, la recepción se da por cumplida igual.
+
+**Derechos.** Ordenar en cualquier momento la inspección de cualquier trabajo, incluso haciéndolo descubrir: si estaba bien ejecutado, el gasto lo paga el Comitente; si estaba mal, el Contratista. Rechazar materiales. Aprobar o rechazar el plan de trabajo y sus modificaciones. Exigir el retiro de personal por incompetencia o mala conducta.
+
+### El Contratista
+
+**Obligaciones.** Proveer mano de obra capacitada, materiales de primera calidad, maquinaria y herramientas. Presentar el plan de trabajo dentro de los **10 días corridos** de firmado el contrato. Iniciar los trabajos dentro de los **3 días** del acta de entrega del terreno. Constituir las garantías: **1 % de la propuesta** por mantenimiento de oferta y **5 %** de cumplimiento del contrato. Cumplir el convenio UOCRA, los seguros del personal y las normas de higiene y seguridad. Avisar al Director de Obra con **5 días** de anticipación cuando un trabajo deba ensayarse. Entregar planos conforme a obra y vistas fotográficas. No transferir ni subcontratar sin autorización previa. Pagar el otro **50 % del sellado**.
+
+**Derechos.** Pedir **prórroga** del plazo por causas de fuerza mayor no imputables, notificándolas por escrito dentro de las 48 horas. Cobrar la **variación de costo** de todo lo que suba después de presentada la oferta. Si el Comitente se atrasa en el pago: **paralizar la obra o bajar el ritmo**, cobrar a valor constante hasta el pago efectivo, más intereses a la tasa del Banco Nación. Rescindir el contrato si el Comitente no paga los certificados, si debe paralizar 30 días corridos por causas ajenas, o si el proyecto se modifica en más del **20 %** del monto contratado.
+
+### El personal obrero
+
+El Contratista responde por su propio personal y por el de los subcontratistas: examen pre y post ocupacional, jornales mínimos según el convenio colectivo, seguro obrero, pólizas, servicio de medicina laboral, médico de asistencia y ambulancia.
+
+---
+
+## Los pasos legales, en orden
+
+1. **Llamado a licitación** — el Comitente, por medio del Director de Obra, define objeto, sistema de contratación, plazo y forma de certificación.
+2. **Invitación** — carta a cada empresa. Al ser licitación privada, solo participa el invitado.
+3. **Retiro de pliegos y consultas** — toda consulta va por escrito, y la respuesta se comunica **a todos los oferentes**: nadie puede quedar con información que los otros no tengan.
+4. **Presentación y apertura de sobres** — hora límite, acto privado. Lo que llega tarde se devuelve sin abrir. Desde este momento corre el mantenimiento de la oferta y queda fijado el mes base de precios.
+5. **Estudio de las propuestas** — se evalúan precio, calidad, condiciones de pago, plazo y antecedentes. No gana automáticamente el más barato.
+6. **Adjudicación** — se elige al oferente. Todavía no hay contrato.
+7. **Firma del contrato (contrata)** — recién acá nacen las obligaciones recíprocas. Se sella y se constituyen las garantías.
+8. **Acta de entrega del terreno y acta de iniciación de los trabajos** — se firman el mismo día y disparan el plazo de ejecución.
+9. **Ejecución** — certificación mensual, órdenes de servicio, retención del 5 %, variación de costo.
+10. **Acta de recepción provisional** — se reciben los trabajos y arranca el plazo de garantía.
+11. **Plazo de garantía (60 días corridos)** — el Comitente retiene el fondo de reparos por si aparecen deficiencias.
+12. **Acta de recepción definitiva** — se devuelve el fondo de reparos y se extingue la responsabilidad contractual por vicios aparentes.
+
+---
+
 ## El hilo lógico, en una línea
 
 **Defino** la obra (Doc. 1) → **mido** cuánto hay de cada cosa (cómputo) → **le pongo precio** a cada unidad (costes unitarios) → **sumo** gastos generales, imprevistos, beneficio e impuestos (presupuesto) → **lo distribuyo en el tiempo** (planificación) → **lo encuadro legalmente** (licitación, pliegos, contrato).
