@@ -36,7 +36,14 @@ El mes está mal: las consultas son en **enero**. El llamado y el Pliego de Cond
 Dice: *"…en la Ciudad de Rosario a los **(22) veintidós días del mes de Febrero del año 2027**."*
 La contrata está encabezada "Rosario, lunes 1° de marzo de 2027", y las tres actas se remiten al *"Contrato de fecha 1° de marzo de 2027"*. La fecha de cierre debe ser **1° de marzo de 2027**.
 
-**1.5 — Nombre del Comitente.**
+**1.5 — Falta la fecha del llamado.**
+El **14 de diciembre de 2026 aparece una sola vez en todo el archivo**: en el cronograma. Ni la pieza "Llamado a licitación" ni la "Invitación a la licitación" llevan fecha de emisión.
+
+Son dos documentos que en la realidad salen firmados y fechados —el oferente cuenta los plazos desde ahí—, así que a las dos hay que ponerles **Rosario, lunes 14 de diciembre de 2026**. La invitación además cierra con "Saluda a Ud. muy atentamente" sin lugar, fecha ni firma del Director de Obra.
+
+Esto no es una contradicción, es un faltante: no hay ninguna fecha en el archivo que discuta con el 14 de diciembre.
+
+**1.6 — Nombre del Comitente.**
 En la invitación a la licitación figura **"Maricel Bertoni"**. En las otras 11 apariciones del documento es **"Maricel Bertani"**.
 
 ---
