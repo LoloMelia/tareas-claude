@@ -2,19 +2,23 @@
 
 Chequeo de `Base_Cronograma_Pliegos_Contrata_y_Actas.docx` contra el cronograma y contra sus propios artículos.
 
-## El cronograma, como está en el archivo
+> **Resuelto.** Las 30 correcciones están aplicadas sobre el archivo original, en rojo tachado lo que estaba mal y en verde lo que va en su lugar.
+>
+> El cambio de fondo: la apertura de sobres se corrió del 8 al **10 de febrero de 2027**. En 2027 la Pascua cae el 28 de marzo, así que el lunes 8 y el martes 9 de febrero son **Carnaval**, feriados nacionales, y no se puede hacer el acto licitatorio. Desde ahí se recalculó toda la cadena aplicando los artículos y descontando feriados.
+
+## El cronograma corregido
 
 | Hito | Fecha |
 |---|---|
 | Llamado a licitación | lunes 14 de diciembre de 2026 |
 | Consultas | lunes 11 al lunes 18 de enero de 2027 |
-| Entrega de propuestas — apertura de sobres | lunes 8 de febrero de 2027 (precio feb. 2027) |
-| Estudio de propuestas | miércoles 17 de febrero de 2027 |
-| Adjudicación de la obra | lunes 22 de febrero de 2027 |
-| Firma del contrato | lunes 1° de marzo de 2027 |
-| Entrega del terreno — acta de iniciación | lunes 8 de marzo de 2027 |
-| Acta de recepción provisoria | miércoles 8 de marzo de 2028 |
-| Acta de recepción definitiva | lunes 8 de mayo de 2028 |
+| Entrega de propuestas — apertura de sobres | miércoles 10 de febrero de 2027 (precio feb. 2027) |
+| Estudio de propuestas | hasta el miércoles 24 de febrero de 2027 |
+| Adjudicación de la obra | miércoles 3 de marzo de 2027 |
+| Firma del contrato | lunes 8 de marzo de 2027 |
+| Entrega del terreno — acta de iniciación | lunes 15 de marzo de 2027 |
+| Acta de recepción provisoria | miércoles 15 de marzo de 2028 |
+| Acta de recepción definitiva | lunes 15 de mayo de 2028 |
 
 ---
 

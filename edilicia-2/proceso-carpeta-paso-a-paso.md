@@ -180,10 +180,10 @@ Cronograma con llamado a licitación el **14 de diciembre de 2026**. Los plazos 
 | Hito | Fecha | Plazo que lo fija |
 |---|---|---|
 | Llamado a licitación | lunes 14 de diciembre de 2026 | — |
-| Consultas | del lunes 11 al lunes 18 de enero de 2027 | art. 5 (ventana fijada por fecha) |
-| Entrega de propuestas — apertura de sobres | lunes 8 de febrero de 2027 | art. 6 (fecha y hora fijas) |
-| Estudio de propuestas | hasta el lunes 22 de febrero de 2027 | art. 12 — 10 días hábiles |
-| Adjudicación de la obra | lunes 1 de marzo de 2027 | art. 12 — 7 días |
+| Consultas | del lunes 11 al lunes 18 de enero de 2027 | art. 5 — ventana fijada por fecha |
+| Entrega de propuestas — apertura de sobres | miércoles 10 de febrero de 2027 | art. 6 — fecha y hora fijas |
+| Estudio de propuestas | hasta el miércoles 24 de febrero de 2027 | art. 12 — 10 días hábiles |
+| Adjudicación de la obra | miércoles 3 de marzo de 2027 | art. 12 — 7 días |
 | Firma del contrato | lunes 8 de marzo de 2027 | art. 13 — 5 días |
 | Entrega del terreno — acta de iniciación | lunes 15 de marzo de 2027 | art. 9 — 5 días hábiles |
 | Acta de recepción provisoria | miércoles 15 de marzo de 2028 | art. 9 — 12 meses de obra |
@@ -191,13 +191,12 @@ Cronograma con llamado a licitación el **14 de diciembre de 2026**. Los plazos 
 
 **Precio base: FEBRERO 2027.** Es la fecha de apertura de sobres, y es el mes al que se atan la lista de precios, los jornales, los costes unitarios y el **índice base de la fórmula de variación de costo** (art. 11).
 
-El **mantenimiento de ofertas** (art. 14) es de 31 días corridos desde la apertura: vence el 11 de marzo de 2027, así que la firma del contrato del 8 de marzo entra dentro del plazo.
+Cuatro criterios usados al fechar:
 
-Tres criterios usados al fechar:
-
-- El plazo de obra de esta casa es de **12 meses / 53 semanas / 260 días hábiles**. Los 7 meses y 154 días hábiles de la carpeta modelo corresponden a Rueda 9 (131 m²); acá la superficie a computar es más del doble.
-- Ningún hito cae sábado ni domingo. La firma del contrato daba sábado 6 de marzo y se corrió al lunes 8.
-- Las consultas van en enero. Calcadas del modelo caían entre el 29 de diciembre y el 5 de enero, en plena feria.
+- **La apertura va el 10 de febrero, no el 8.** En 2027 la Pascua cae el 28 de marzo, así que el **lunes 8 y el martes 9 de febrero son Carnaval**, feriados nacionales. No se puede hacer el acto licitatorio esos días: el 10 es el primer día hábil siguiente.
+- Desde la apertura en adelante, cada fecha sale de aplicar el artículo, descontando feriados. Ningún hito cae sábado, domingo ni feriado.
+- El **mantenimiento de ofertas** (art. 14) es de 31 días corridos desde la apertura: vence el 13 de marzo de 2027, así que la firma del contrato del 8 de marzo entra dentro del plazo.
+- El plazo de obra es de **12 meses**. Del 15 de marzo de 2027 al 15 de marzo de 2028 hay **257 días hábiles reales** descontando feriados nacionales; los 264 que figuran en el pliego son la cifra de planificación, y el respaldo es el plan de trabajo.
 
 **Paso 28 — Llamado a licitación.**
 Objeto, sistema de contratación (**ajuste alzado relativo**), consultas, lugar y fecha de apertura, plazo de ejecución, forma de certificación y fórmula de variación de costo.
